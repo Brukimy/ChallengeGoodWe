@@ -1,0 +1,23 @@
+# Ambiente Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+.venv/
+venv/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Chaves e segredos
+*.key
+.env*
+
+# Pasta interna do Claude (memórias locais)
+.claude/
+
+# Arquivos grandes de vídeo (ficam no Drive)
+Video/
+
+# PDFs originais (ficam no Drive)
+PDF/

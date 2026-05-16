@@ -1,0 +1,114 @@
+================================================================
+FIAP EV CHALLENGE 2026 — SPRINT 1
+GoodWe EV Assistant — Chatbot Inteligente para Carregadores Veiculares
+================================================================
+
+----------------------------------------------------------------
+INTEGRANTES DO GRUPO
+----------------------------------------------------------------
+RM: 572899 - Patrick Fernandes Martins Pais (Scrum Master)
+RM: 571836 - Bruna Yukimy Hada
+RM: 571562 - Denize Ferrante
+RM: 570436 - Gabriel Del Pizzo Pintor
+RM: 572395 - Gabriel Dias Menezes
+RM: 570540 - Ian Rodrigues Martins
+
+----------------------------------------------------------------
+LINKS DO REPOSITÓRIO
+----------------------------------------------------------------
+Repositório GitHub:
+[LINK_DO_REPOSITÓRIO]
+
+Fluxograma (Miro / Draw.io):
+[LINK_DO_FLUXOGRAMA]
+
+----------------------------------------------------------------
+MODELO DE TESTE — PERGUNTAS E RESPOSTAS ESPERADAS
+----------------------------------------------------------------
+
+PERSONA: Operador Comercial (ChargeGrid Intelligence)
+
+P1: Qual protocolo o GoodWe HCA G2 suporta para integração
+    com sistemas de gestão de eletropostos?
+
+R1: O GoodWe HCA G2 suporta o protocolo OCPP 1.6 (Open Charge
+    Point Protocol), que permite integração com sistemas de
+    gestão de eletropostos (CSMS) para controle remoto de
+    sessões de carga, monitoramento de status, faturamento e
+    geração de relatórios de consumo.
+
+----
+
+P2: Qual é a potência máxima de carregamento do HCA G2 e
+    quais modos de carga ele suporta?
+
+R2: O GoodWe HCA G2 oferece potência máxima de 22 kW em
+    operação trifásica (400V, 32A) ou 7,4 kW em operação
+    monofásica (230V, 32A). Suporta o Modo 3 de carregamento
+    AC conforme IEC 61851, com comunicação veículo-carregador
+    via piloto de controle (CP).
+
+----
+
+PERSONA: Síndico / Administrador de Condomínio (EV ChargeOps)
+
+P3: É possível limitar a potência de carregamento por usuário
+    no HCA G2 para evitar sobrecarga na rede do condomínio?
+
+R3: Sim. Por meio do protocolo OCPP 1.6 integrado a um sistema
+    de gestão (CSMS), é possível configurar perfis de
+    carregamento com limites de corrente e potência individuais
+    por ponto de carga. Isso permite que o síndico defina cotas
+    de consumo por unidade, evitando sobrecarga na rede elétrica
+    e facilitando o rateio de custos entre moradores.
+
+----
+
+PERSONA: Técnico de Instalação
+
+P4: Qual é o grau de proteção IP do carregador HCA G2 e
+    onde ele pode ser instalado?
+
+R4: O GoodWe HCA G2 possui certificação IP54, o que significa
+    proteção contra poeira (parcial) e contra respingos de água
+    em qualquer direção. Adequado para instalação em ambientes
+    internos e semi-externos, como garagens cobertas e
+    estacionamentos. Para instalações totalmente expostas ao
+    tempo, recomenda-se abrigo adicional.
+
+----
+
+P5: Quais certificações internacionais o HCA G2 possui?
+
+R5: O GoodWe HCA G2 é certificado por: CE (União Europeia),
+    CB (IEC System), RCM (Austrália/Nova Zelândia), RETIE
+    (Colômbia) e EN 303 645 (segurança cibernética IoT).
+    Essas certificações atestam conformidade com normas de
+    segurança elétrica e cibersegurança em múltiplos mercados.
+
+----
+
+PERSONA: Usuário Final / Morador
+
+P6: Como inicio uma sessão de carga com o GoodWe HCA G2?
+
+R6: Para iniciar uma sessão: (1) Conecte o cabo Tipo 2 ao
+    veículo e ao carregador; (2) Se configurado com RFID,
+    aproxime o cartão autorizado do leitor; (3) O LED mudará
+    para azul pulsante, confirmando que a carga está em
+    andamento. Em modo Free Charge, a carga inicia
+    automaticamente ao conectar o cabo.
+
+----
+
+P7 [pergunta de acompanhamento — testa histórico de conversa]
+   (após P6): E como eu sei quando o carro terminou de carregar?
+
+R7: O HCA G2 indica o fim da carga pelo LED indicador: quando
+    concluída, o LED muda para verde fixo. Se integrado a um
+    portal via OCPP, o usuário recebe notificação digital com
+    resumo da sessão (energia fornecida, duração e custo).
+
+================================================================
+FIM DO ENTREGÁVEL - SPRINT 1
+================================================================
