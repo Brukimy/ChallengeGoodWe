@@ -17,7 +17,7 @@ RM: 570540 - Ian Rodrigues Martins
 LINKS DO REPOSITÓRIO
 ----------------------------------------------------------------
 Repositório GitHub:
-[LINK_DO_REPOSITÓRIO]
+https://github.com/Brukimy/ChallengeGoodWe
 
 Fluxograma (Miro / Draw.io):
 [LINK_DO_FLUXOGRAMA]
