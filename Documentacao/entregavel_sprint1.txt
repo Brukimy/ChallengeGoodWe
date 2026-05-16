@@ -19,8 +19,8 @@ LINKS DO REPOSITÓRIO
 Repositório GitHub:
 https://github.com/Brukimy/ChallengeGoodWe
 
-Fluxograma (Miro / Draw.io):
-[LINK_DO_FLUXOGRAMA]
+Fluxograma (Google Drive — HTML interativo):
+https://drive.google.com/file/d/1LJqcg25mR7dec4DTl2zZSj0VtX1PJUB5/view?usp=sharing
 
 ----------------------------------------------------------------
 MODELO DE TESTE — PERGUNTAS E RESPOSTAS ESPERADAS

@@ -84,7 +84,7 @@ O chatbot **não é uma demonstração genérica** — é pensado como ferrament
 
 ## Fluxograma de Funcionamento
 
-> 📌 **Versão visual:** [LINK_DO_FLUXOGRAMA — adicionar após salvar no Miro/Draw.io] *(Miro / Draw.io)*
+> 📌 **Versão visual:** https://drive.google.com/file/d/1LJqcg25mR7dec4DTl2zZSj0VtX1PJUB5/view?usp=sharing *(Miro / Draw.io)*
 
 ```
 ┌─────────────────────────────────────────────────────────┐
